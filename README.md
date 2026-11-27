@@ -1,0 +1,39 @@
+# Clipper
+
+"Clip saved" pop-ups for the OBS replay buffer, a clip library you can search by day, quick look with sound,
+a trim window, merging, one-click copy to Discord, and bookmarks for your recordings. Windows 10 / 11.
+
+## Download
+
+**[Get the latest version](https://github.com/throughdroughtandfamine/clipper-releases/releases/latest)**
+
+Download `Clipper.<version>.Setup.exe`, run it and click Install. It installs for your Windows account only
+(no admin), adds Desktop and Start menu shortcuts, and starts Clipper.
+
+Windows may say "Windows protected your PC" because the app isn't code-signed: click **More info**, then
+**Run anyway**.
+
+Once installed, Clipper keeps itself up to date: it downloads new versions in the background (never while a
+game is in front), checks them, and installs when you click **Restart**.
+
+## Before you start (in OBS)
+
+1. Settings > Output > Replay Buffer: enable it. Settings > Hotkeys: give "Save Replay" a key.
+2. Tools > WebSocket Server Settings: tick "Enable WebSocket server".
+
+You need OBS Studio 28 or newer. Clipper reads the WebSocket password from OBS on the same PC, so there's
+usually nothing to type.
+
+## Games and anti-cheat
+
+Clipper doesn't touch games: it doesn't open game processes, read their memory, inject anything, look at
+their windows, capture the screen or hook the keyboard or mouse, and it installs no driver. While a
+fullscreen game is in front only the sound plays; pop-ups wait until you leave the game.
+
+## Uninstall
+
+Windows Settings > Apps > Installed apps > Clipper > Uninstall. Your clips are never touched.
+
+---
+
+This repository only hosts Clipper's downloads.
