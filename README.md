@@ -1,7 +1,8 @@
 # Clipper
 
-"Clip saved" pop-ups for the OBS replay buffer, a clip library you can search by day, quick look with sound,
-a trim window, merging, one-click copy to Discord, and bookmarks for your recordings. Windows 10 / 11.
+"Clip saved" pop-ups for the OBS replay buffer and NVIDIA Instant Replay, a clip library you can search by
+day, quick look with sound, a trim window, merging, one-click copy to Discord, and bookmarks for your
+recordings. Windows 10 / 11.
 
 ## Download
 
@@ -23,6 +24,11 @@ game is in front), checks them, and installs when you click **Restart**.
 
 You need OBS Studio 28 or newer. Clipper reads the WebSocket password from OBS on the same PC, so there's
 usually nothing to type.
+
+## NVIDIA Instant Replay
+
+Clips saved with NVIDIA's Instant Replay (Alt+F10) get the same pop-up, library and trim window; Clipper
+finds NVIDIA's videos folder by itself. Only using NVIDIA? Turn OBS off at the top of Settings.
 
 ## Games and anti-cheat
 
