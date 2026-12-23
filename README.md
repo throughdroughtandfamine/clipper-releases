@@ -15,7 +15,8 @@ Windows may say "Windows protected your PC" because the app isn't code-signed: c
 **Run anyway**.
 
 Once installed, Clipper keeps itself up to date: it downloads new versions in the background (never while a
-game is in front), checks them, and installs when you click **Restart**.
+game is in front), checks them, and installs when you click **Restart**. If a new version can't start on your PC,
+starting Clipper a third time puts back the one that worked.
 
 ## Before you start (in OBS)
 
