@@ -15,16 +15,18 @@ Windows may say "Windows protected your PC" because the app isn't code-signed: c
 **Run anyway**.
 
 Once installed, Clipper keeps itself up to date: it downloads new versions in the background (never while a
-game is in front), checks them, and installs when you click **Restart**. If a new version can't start on your PC,
+game is in front), checks them, and installs when you click **Restart** or the next time it starts. If a new version can't start on your PC,
 starting Clipper a third time puts back the one that worked.
 
-## Before you start (in OBS)
+## The first start
+
+Clipper finds OBS or NVIDIA's app by itself, checks that replays are on, and waits for your first clip. If OBS
+isn't ready, click **Set up** and close OBS for a moment: Clipper turns on what it needs and opens OBS again.
+
+You need OBS Studio 28 or newer, or NVIDIA's app. To do it by hand in OBS:
 
 1. Settings > Output > Replay Buffer: enable it. Settings > Hotkeys: give "Save Replay" a key.
 2. Tools > WebSocket Server Settings: tick "Enable WebSocket server".
-
-You need OBS Studio 28 or newer. Clipper reads the WebSocket password from OBS on the same PC, so there's
-usually nothing to type.
 
 ## NVIDIA Instant Replay
 
